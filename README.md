@@ -1,40 +1,18 @@
-# Azhar Memon | Personal Portfolio
+# Azhar Memon — Personal Portfolio
 
-Welcome to my personal portfolio website!
+A static, multi-page personal portfolio built with HTML, CSS, JavaScript and Bootstrap.
 
-This project showcases my background, technical skills, education,
-projects, and interests in technology and software development.
+## Pages
+- `index.html` — Home
+- `skills.html` — Education and skills
+- `projects.html` — Project archive with search and category filters
+- `contact.html` — Contact details and an email-preparing form
 
-## About Me
-
-I am a Computer Systems Engineering student with an interest in
-programming, web development, and emerging technologies.
-
-## Website Pages
-
-- **Home:** Introduction and welcome section.
-- **Skills:** My technical skills and education.
-- **Projects:** A showcase of my work and projects.
-- **Contact:** Contact information and contact form interface.
-
-## Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-
-## Project Purpose
-
-This portfolio was developed as part of my Web Engineering
-Laboratory Task to demonstrate multi-page website development,
-GitHub version control, and deployment using Vercel.
+## Run locally
+Open `index.html` in a browser, or use the VS Code Live Server extension.
 
 ## Deployment
-
-The live website will be hosted on Vercel.
+This static site can be deployed directly to Vercel. No PHP runtime or database is required.
 
 ## Author
-
-**Azhar Memon**
-
-Computer Systems Engineering Student
+Azhar Memon — Computer Systems Engineering student.
