@@ -1,4 +1,3 @@
-# azhar-memon-portfolio
 # Azhar Memon | Personal Portfolio
 
 Welcome to my personal portfolio website!
